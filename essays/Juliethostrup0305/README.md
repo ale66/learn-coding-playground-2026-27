@@ -3,8 +3,8 @@
 An exam project that downloads messages from public Telegram channels with Python and [Telethon](https://docs.telethon.dev)
 
 > **Course:** _Coding for Computational Social Science_  
-> **Author:** _ale66_  
-> **Date:** _12/2026_
+> **Author:** _juliethostrup0305_  
+> **Date:** _12/15/2026_
 
 ---
 
