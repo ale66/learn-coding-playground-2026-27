@@ -3,8 +3,8 @@
 An exam project that downloads messages from public Telegram channels with Python and [Telethon](https://docs.telethon.dev)
 
 > **Course:** _Coding for Computational Social Science_  
-> **Author:** _ale66_  
-> **Date:** _12/2026_
+> **Author:** _sofzabeoo_  
+> **Date:** _15/12/2026_
 
 ---
 
@@ -17,4 +17,4 @@ An exam project that downloads messages from public Telegram channels with Pytho
 
 ## Research question
 
-_The October 2026 riots in Milan and elsewhere: how did posting activity evolve over time?"_
+_The Italian pro-Palestinian Telegramsphere in autumn 2026: how did protest-related keywords evolve over time?_
