@@ -18,3 +18,7 @@ An exam project that downloads messages from public Telegram channels with Pytho
 ## Research question
 
 _The Italian pro-Palestinian Telegramsphere in autumn 2026: how did protest-related keywords evolve over time?_
+
+## Settings
+
+Seed: `giovanipalestinesi`, date: 12/12/2026, 200 messages per channel, 2 snowball rounds, top 5 channels by number of mentions.
