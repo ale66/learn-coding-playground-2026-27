@@ -1,0 +1,11 @@
+# secret keys and Telegram login - never push these
+config.py
+*.session
+*.session-journal
+
+# downloaded messages (may contain personal data)
+data/
+
+.ipynb_checkpoints/
+__pycache__/
+*.csv
