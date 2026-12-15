@@ -22,9 +22,8 @@ _The October 2026 riots in Milan and elsewhere: how did posting activity evolve 
 My research question:
 "How is the theme of 'protest' present online in global news channels on Telegram, and how do they evolve from the 15th October to 17th October"
 
-I choose the dates in my research question to see what happend before the 17th October where the big riot in Italy took place. I choose to look at the dates 15th and 16th October to see what happend before in terms on protests and riots.
-
 1. Datacollection/Sampling:
+I choose the dates in my research question to see what happend before the 17th October where the big riot in Italy took place. I choose to look at the dates 15th and 18th October to see what happend before and after in terms on protests and riots.
 Starting from the first seed "Ciaoitalianews" without luck to find a relevant new seed from snowball sambling, I gave it another try to manualy find an English news channel to continue the search with brics_info that did not have any forwards either. 
 Lastly I had luck with the Seed WeTheMedia with 11 forward channels. Here I researched with the first snowball sample round and found the one with most forwards SGTnewsNetwork, and the other channels that gave relevant content to collect in total 5 channels. 
 Overall: What I did here to find the main seed channel was with manual search and ended with snowball sampling to be find forward messageing in the channels to lead me to similar channels.
@@ -39,11 +38,11 @@ And at last a total count on how many times each keyword was metioned in total, 
 
 3. Data visualization (using matplotlib.pyplot):
 The first data visualization I made was a simple barchart to viasualize the total count of the 4 keywords. 
-The second data visualization I made was a linechart to visualize the daily mention of keywords for each the 15th, 16th and 17th.
+The second data visualization I made was a linechart to visualize the daily mention of keywords for each the 15th, 16th, 17th and 18th.
 
 4. Findings from analysis:
-The most used keyword: 
-The day were most keywords where used: the 17th
+The most used keyword: Riot
+The day were most keywords where used: on the 18th, with significant growth building up.
 
 5. Conclusion:
 In conclusion I found most expententional growth from the keywords was on the 17th October when the riot in Italy took place. I recognize this, as this was a growth from the event that took place in the October 2026 riots in Milan and elsewhere in Italy and also France.
@@ -53,4 +52,6 @@ For further repeatition of the methode and code, I suggest looking into dates af
 
 7. Limitations:
 A clear limitiation as mentioned before, was the language barrier to find relevant channels outside english speaking countries. Therefore it was not possible to find Italian groups to join, and the reason I chose to work with news channels instead.
-It could also be interesting with a bigger sample on more data, and working with more keywords to get a more detailed insight on the topic. 
+It could also be interesting with a bigger sample on more data, and working with more keywords to get a more detailed insight on the topic. It could be beneficial to have more samples and more dates to get more data to make it a more complicated research design.
+
+**more notatations for each step and specific code are to be found in the baseline-notebook-ida02n.ipynb

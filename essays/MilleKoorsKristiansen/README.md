@@ -18,11 +18,14 @@ An exam project that downloads messages from public Telegram channels with Pytho
 ## Research question
 How does the frequency of protest related messages vary across selected English-speaking Telegram channels between October 16 and October 25, 2026?
 
+# Instructions
+To run my code plaese run pip install -r requirements.txt in the terminal
+
 ## Results and methodological limitations 
 
 ## Snowball sampling and channel selection 
 
-The initial exploration of Telegram channels was conducted in collaboration with other students. We investigated which channels our respective seed channels referred to through forwarded messages, Telegram links and mentions. This process allowed us to identify potential connections between channels and explore the broader Telegramsphere. 
+My seed channel is WeTheMedia, and my other researched channels are sgtnewsnetwork, police_frequency, libsontiktok and insiderpaper. The initial exploration of Telegram channels was conducted in collaboration with other students. We investigated which channels our respective seed channels referred to through forwarded messages, Telegram links and mentions. This process allowed us to identify potential connections between channels and explore the broader Telegramsphere. 
 Based on this collaborative exploration, four additional channels were selected for further analysis alongside my seed channel. The purpose of this sampling process was to establish a dataset of interconnected channels rather than selecting channels entirely at random.
 
 # Preliminary keyword filtering 
@@ -43,7 +46,7 @@ The final lexicon was subsequently applied to the entire collected dataset to id
 
 # Lonitudial analysis
 
-After applying the final lexicon to the collected dataset, the matching messages were grouped by date and Telegram channel. This made it possible to investigate the temporal distribution of protest-related communication between October 16 and October 26, 2026.
+After applying the final lexicon to the collected dataset, the matching messages were grouped by date and Telegram channel. This made it possible to investigate the temporal distribution of protest-related communication between October 16 and October 25, 2026.
 
 Two line charts were created using Matplotlib. The first chart illustrates the overall number of protest-related messages per day across the selected channels, while the second chart distinguishes between the individual channels.
 
@@ -60,5 +63,7 @@ Conversely, the approach may generate false negatives, as messages concerning pr
 Another limitation concerns the sampling process. Since the channels were identified through references from selected seed channels and collaborative exploration, the dataset does not necessarily represent the broader English-speaking Telegramsphere.
 
 The message limit applied during data collection may also affect the temporal coverage of the dataset. Highly active channels may reach the collection limit before the entire study period has been covered. Consequently, differences between channels may partly reflect differences in posting activity and data availability.
+
+One more limitation was the difficulty of identifying suitable Telegram channels during the snowball sampling process. Many of the channels identified through our initial seed channels did not refer to other channels, leading to dead ends in the sampling process. Additionally, some channels primarily shared videos with little or no accompanying text, making them unsuitable for a lexicon-based analysis. Consequently, a considerable amount of time was spent identifying a suitable seed channel that provided both relevant textual content and connections to other channels. This may have introduced a selection bias towards channels with more textual content and stronger connections within the Telegramsphere.
 
 Finally, the current visualisations measure the number of messages containing at least one keyword rather than the total number of individual keyword occurrences. A message containing several keywords is therefore counted only once. The results should consequently be interpreted as the frequency of potentially protest-related messages rather than the overall frequency of protest-related terminology.
