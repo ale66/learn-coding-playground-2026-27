@@ -45,10 +45,10 @@ The most used keyword: Riot
 The day were most keywords where used: on the 18th, with significant growth building up.
 
 5. Conclusion:
-In conclusion I found most expententional growth from the keywords was on the ***17th October*** when the riot in Italy took place. I recognize this, as this was a growth from the event that took place in the October 2026 riots in Milan and elsewhere in Italy and also France.
+In conclusion I found most expententional growth from the keywords was on the 18th October when the riot in Italy took place. I recognize this, as this was a growth from the event that took place in the October 2026 riots in Milan and elsewhere in Italy and also France.
 
 6. Repeatiotion of research:
-For further repeatition of the methode and code, I suggest looking into dates after the 17th October in either the Channels provided or prefably in channels with Italian or France origin. This is suitable for the people speaking the language, and I was not successfull looking into theese channel as I do not understand the language proberly to do the exact research on keywords.
+For further repeatition of the methode and code, I suggest looking into dates after the 18th October in either the Channels provided or prefably in channels with Italian or France origin. This is suitable for the people speaking the language, and I was not successfull looking into theese channel as I do not understand the language proberly to do the exact research on keywords.
 
 7. Limitations:
 A clear limitiation as mentioned before, was the language barrier to find relevant channels outside english speaking countries. Therefore it was not possible to find Italian groups to join, and the reason I chose to work with news channels instead.
